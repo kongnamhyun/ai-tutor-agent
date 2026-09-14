@@ -1,0 +1,92 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments and caches
+aicoprof_env/
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime databases and user data
+*.db
+*.sqlite
+*.sqlite3
+user_data.db
+src/data/chat_sessions/
+
+# Generated vector stores
+chroma_db/
+src/chroma_db/
+src/orchestrator/chroma_db/
+
+# Local course materials (large and potentially copyrighted)
+data/
+
+# Model weights, adapters, checkpoints, and training artifacts
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+*.bin
+src/slm_finetune/adapters/
+src/slm_finetune/outputs/**
+!src/slm_finetune/outputs/
+!src/slm_finetune/outputs/comparison_report.md
+checkpoints/
+models/
+
+# Hugging Face, Ollama, and ML caches
+.cache/
+**/.cache/
+.huggingface/
+huggingface/
+**/huggingface/cache/
+.ollama/
+ollama_data/
+wandb/
+mlruns/
+
+# Generated evaluation outputs; keep hand-written execution guides only
+outputs/**
+!outputs/**/
+!outputs/**/README.md
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
+tmp/
+temp/
+scratch/
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

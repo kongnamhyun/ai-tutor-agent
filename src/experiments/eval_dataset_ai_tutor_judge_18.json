@@ -1,0 +1,216 @@
+[
+  {
+    "id": "rag_001",
+    "question": "RAG 프로세스를 단계별로 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "RAG",
+      "검색",
+      "생성",
+      "문서"
+    ]
+  },
+  {
+    "id": "rag_002",
+    "question": "Embedding이 RAG에서 왜 필요한지 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "Embedding",
+      "벡터",
+      "유사도",
+      "검색"
+    ]
+  },
+  {
+    "id": "rag_005",
+    "question": "RAG에서 Text Splitter가 필요한 이유를 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "Text Splitter",
+      "chunk",
+      "문서",
+      "분할"
+    ]
+  },
+  {
+    "id": "rag_010",
+    "question": "RAG에서 검색 결과가 답변에 반영되는 과정을 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "검색 결과",
+      "답변",
+      "context",
+      "RAG"
+    ]
+  },
+  {
+    "id": "rl_002",
+    "question": "Q-learning과 SARSA의 차이를 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "Q-learning",
+      "SARSA",
+      "on-policy",
+      "off-policy"
+    ]
+  },
+  {
+    "id": "rl_004",
+    "question": "Value Function과 Q Function의 차이가 뭐야?",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "Value Function",
+      "Q Function",
+      "상태",
+      "행동"
+    ]
+  },
+  {
+    "id": "ml_003",
+    "question": "과적합이 무엇이고 어떻게 줄일 수 있는지 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "과적합",
+      "일반화",
+      "정규화",
+      "검증"
+    ]
+  },
+  {
+    "id": "ml_004",
+    "question": "정규화와 표준화의 차이를 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "정규화",
+      "표준화",
+      "스케일링",
+      "평균"
+    ]
+  },
+  {
+    "id": "genai_001",
+    "question": "GAN에서 Generator와 Discriminator의 역할을 설명해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "GAN",
+      "Generator",
+      "Discriminator",
+      "가짜"
+    ]
+  },
+  {
+    "id": "genai_004",
+    "question": "VAE와 GAN의 차이를 비교해줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": [
+      "VAE",
+      "GAN",
+      "생성",
+      "비교"
+    ]
+  },
+  {
+    "id": "quiz_001",
+    "question": "RAG 개념을 확인할 수 있는 객관식 문제 1개 만들어줘",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": [
+      "문제",
+      "보기",
+      "정답",
+      "해설"
+    ]
+  },
+  {
+    "id": "quiz_004",
+    "question": "Q-learning과 SARSA 차이에 대한 객관식 문제를 출제해줘",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": [
+      "Q-learning",
+      "SARSA",
+      "보기",
+      "해설"
+    ]
+  },
+  {
+    "id": "quiz_008",
+    "question": "GAN의 Generator와 Discriminator 역할에 대한 문제를 내줘",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": [
+      "GAN",
+      "Generator",
+      "Discriminator",
+      "정답"
+    ]
+  },
+  {
+    "id": "grading_001",
+    "question": "방금 문제의 정답은 2번이야. 맞는지 채점해줘",
+    "expected_intent": "QUIZ_GRADING",
+    "task_type": "QUIZ_GRADING",
+    "keywords": [
+      "정답",
+      "채점",
+      "해설"
+    ]
+  },
+  {
+    "id": "grading_005",
+    "question": "방금 퀴즈에서 내가 고른 답이 오답인지 채점하고, 틀렸다면 어떤 개념을 다시 공부해야 하는지 알려줘",
+    "expected_intent": "QUIZ_GRADING",
+    "task_type": "QUIZ_GRADING",
+    "keywords": [
+      "채점",
+      "오답",
+      "개념",
+      "해설"
+    ]
+  },
+  {
+    "id": "path_001",
+    "question": "RAG를 처음 공부하는 학생에게 복습 순서를 추천해줘",
+    "expected_intent": "LEARNING_PATH",
+    "task_type": "LEARNING_PATH",
+    "keywords": [
+      "RAG",
+      "복습",
+      "순서",
+      "추천"
+    ]
+  },
+  {
+    "id": "path_005",
+    "question": "RAG 문제를 자주 틀리는 학생에게 어떤 순서로 복습하면 좋을지 학습 경로를 추천해줘",
+    "expected_intent": "LEARNING_PATH",
+    "task_type": "LEARNING_PATH",
+    "keywords": [
+      "RAG",
+      "복습",
+      "학습 경로",
+      "추천"
+    ]
+  },
+  {
+    "id": "general_004",
+    "question": "pandas로 CSV 파일을 읽고 평균을 계산하는 예시 코드를 보여줘",
+    "expected_intent": "GENERAL_HELP",
+    "task_type": "GENERAL_HELP",
+    "keywords": [
+      "pandas",
+      "CSV",
+      "평균"
+    ]
+  }
+]

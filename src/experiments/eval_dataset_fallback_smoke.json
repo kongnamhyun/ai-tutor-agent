@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fallback_boundary_001",
+    "question": "관련 문제 더 만들어줘",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": ["문제", "보기", "정답", "해설"],
+    "annotation_reason": "문제를 더 만들어 달라는 출제 요청"
+  },
+  {
+    "id": "fallback_boundary_002",
+    "question": "내가 약한 거 다시 공부하려면?",
+    "expected_intent": "LEARNING_PATH",
+    "task_type": "LEARNING_PATH",
+    "keywords": ["취약", "복습", "학습", "추천"],
+    "annotation_reason": "취약 영역에 대한 복습 방법 요청"
+  },
+  {
+    "id": "fallback_boundary_003",
+    "question": "통계",
+    "expected_intent": "PROFILE_QUERY",
+    "task_type": "PROFILE_QUERY",
+    "keywords": ["통계", "퀴즈", "정확도"],
+    "annotation_reason": "AI Tutor 대화 문맥에서 사용자 학습 통계 조회로 정의"
+  },
+  {
+    "id": "fallback_boundary_004",
+    "question": "내 통계",
+    "expected_intent": "PROFILE_QUERY",
+    "task_type": "PROFILE_QUERY",
+    "keywords": ["통계", "학습", "정확도"],
+    "annotation_reason": "사용자 자신의 학습 통계 조회"
+  },
+  {
+    "id": "fallback_boundary_005",
+    "question": "아까 문제 다시 내줘",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": ["문제", "보기", "정답"],
+    "annotation_reason": "이전 주제에 관한 문제 재출제 요청"
+  },
+  {
+    "id": "fallback_boundary_006",
+    "question": "이거 어떻게 해야 해?",
+    "expected_intent": "GENERAL_HELP",
+    "task_type": "GENERAL_HELP",
+    "keywords": [],
+    "annotation_reason": "추가 문맥이 없는 일반 도움 요청은 GENERAL_HELP로 정의"
+  },
+  {
+    "id": "fallback_boundary_007",
+    "question": "자료에서 이 개념 찾아줘",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": ["자료", "개념"],
+    "annotation_reason": "수업자료 검색을 명시한 요청"
+  },
+  {
+    "id": "fallback_boundary_008",
+    "question": "방금 답 2번 맞아?",
+    "expected_intent": "QUIZ_GRADING",
+    "task_type": "QUIZ_GRADING",
+    "keywords": ["정답", "해설"],
+    "annotation_reason": "직전 퀴즈 답안의 정오 확인 요청"
+  },
+  {
+    "id": "fallback_boundary_009",
+    "question": "틀린 부분부터 뭘 공부하면 돼?",
+    "expected_intent": "LEARNING_PATH",
+    "task_type": "LEARNING_PATH",
+    "keywords": ["학습", "복습", "순서"],
+    "annotation_reason": "오답 기반 학습 순서 추천 요청"
+  },
+  {
+    "id": "fallback_boundary_010",
+    "question": "이 코드가 왜 안 돼?",
+    "expected_intent": "GENERAL_HELP",
+    "task_type": "GENERAL_HELP",
+    "keywords": ["코드", "오류"],
+    "annotation_reason": "코드 오류 해결을 위한 일반 도움 요청"
+  },
+  {
+    "id": "fallback_boundary_011",
+    "question": "강의 내용으로 확인 문제 하나만",
+    "expected_intent": "QUIZ_GENERATION",
+    "task_type": "QUIZ_GENERATION",
+    "keywords": ["문제", "보기", "정답"],
+    "annotation_reason": "강의 내용 기반 문제 출제 요청"
+  },
+  {
+    "id": "fallback_boundary_012",
+    "question": "내 기록 보여줘",
+    "expected_intent": "PROFILE_QUERY",
+    "task_type": "PROFILE_QUERY",
+    "keywords": ["기록", "학습", "퀴즈"],
+    "annotation_reason": "사용자 학습 기록 조회 요청"
+  },
+  {
+    "id": "fallback_boundary_013",
+    "question": "이 설명이 수업자료에도 있어?",
+    "expected_intent": "COURSE_SEARCH",
+    "task_type": "COURSE_SEARCH",
+    "keywords": ["수업자료", "설명"],
+    "annotation_reason": "수업자료 근거 확인 요청"
+  },
+  {
+    "id": "fallback_boundary_014",
+    "question": "방금 퀴즈 해설해줘",
+    "expected_intent": "QUIZ_GRADING",
+    "task_type": "QUIZ_GRADING",
+    "keywords": ["퀴즈", "해설", "정답"],
+    "annotation_reason": "직전 퀴즈 결과에 대한 해설 요청"
+  }
+]

@@ -1,0 +1,346 @@
+{
+  "_description": "인공지능학과 수업 개념 관계망. 각 개념의 선행/후속 개념과 난이도를 정의합니다.",
+
+  "concepts": {
+
+    "선형대수": {
+      "subject": "수학 기초",
+      "difficulty": 1,
+      "prerequisites": [],
+      "next_concepts": ["퍼셉트론", "행렬연산", "주성분분석"],
+      "related_concepts": ["미분", "확률통계"],
+      "quiz_topics": ["벡터", "행렬곱", "내적", "고유값"],
+      "importance": "high"
+    },
+
+    "미분": {
+      "subject": "수학 기초",
+      "difficulty": 1,
+      "prerequisites": [],
+      "next_concepts": ["경사하강법", "체인룰", "역전파"],
+      "related_concepts": ["선형대수", "확률통계"],
+      "quiz_topics": ["편미분", "연쇄법칙", "그래디언트"],
+      "importance": "high"
+    },
+
+    "확률통계": {
+      "subject": "수학 기초",
+      "difficulty": 1,
+      "prerequisites": [],
+      "next_concepts": ["베이즈정리", "분류", "생성모델"],
+      "related_concepts": ["미분", "선형대수"],
+      "quiz_topics": ["확률분포", "기댓값", "베이즈정리"],
+      "importance": "medium"
+    },
+
+    "퍼셉트론": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["선형대수", "미분"],
+      "next_concepts": ["신경망", "활성화함수"],
+      "related_concepts": ["분류", "선형회귀"],
+      "quiz_topics": ["단층퍼셉트론", "다층퍼셉트론", "XOR문제", "활성화함수"],
+      "importance": "high"
+    },
+
+    "활성화함수": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["퍼셉트론"],
+      "next_concepts": ["신경망", "역전파"],
+      "related_concepts": ["손실함수"],
+      "quiz_topics": ["ReLU", "Sigmoid", "Softmax", "Tanh", "Vanishing Gradient"],
+      "importance": "high"
+    },
+
+    "신경망": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["퍼셉트론", "활성화함수"],
+      "next_concepts": ["역전파", "손실함수", "CNN", "RNN"],
+      "related_concepts": ["경사하강법"],
+      "quiz_topics": ["순전파", "레이어", "가중치", "편향"],
+      "importance": "high"
+    },
+
+    "손실함수": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["신경망"],
+      "next_concepts": ["역전파", "경사하강법"],
+      "related_concepts": ["활성화함수", "정규화"],
+      "quiz_topics": ["MSE", "Cross Entropy", "BCE", "손실함수 선택 기준"],
+      "importance": "high"
+    },
+
+    "체인룰": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["미분"],
+      "next_concepts": ["역전파"],
+      "related_concepts": ["경사하강법"],
+      "quiz_topics": ["연쇄법칙", "합성함수 미분"],
+      "importance": "high"
+    },
+
+    "역전파": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["신경망", "손실함수", "체인룰", "미분"],
+      "next_concepts": ["Optimizer", "배치정규화"],
+      "related_concepts": ["경사하강법", "활성화함수"],
+      "quiz_topics": ["그래디언트 계산", "오차역전파", "출력층 경사", "은닉층 경사"],
+      "importance": "high"
+    },
+
+    "경사하강법": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["미분", "손실함수"],
+      "next_concepts": ["Optimizer", "역전파"],
+      "related_concepts": ["학습률", "배치"],
+      "quiz_topics": ["SGD", "Mini-batch", "학습률", "Local Minimum"],
+      "importance": "high"
+    },
+
+    "Optimizer": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["경사하강법", "역전파"],
+      "next_concepts": ["파인튜닝", "학습 스케줄러"],
+      "related_concepts": ["배치정규화", "드롭아웃"],
+      "quiz_topics": ["Adam", "RMSProp", "Momentum", "AdaGrad", "학습률 조정"],
+      "importance": "medium"
+    },
+
+    "정규화": {
+      "subject": "딥러닝",
+      "difficulty": 2,
+      "prerequisites": ["신경망"],
+      "next_concepts": ["배치정규화", "드롭아웃"],
+      "related_concepts": ["과적합", "손실함수"],
+      "quiz_topics": ["L1정규화", "L2정규화", "드롭아웃", "과적합 방지"],
+      "importance": "medium"
+    },
+
+    "배치정규화": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["신경망", "정규화"],
+      "next_concepts": ["CNN", "Transformer"],
+      "related_concepts": ["Optimizer", "드롭아웃"],
+      "quiz_topics": ["BN 원리", "학습 안정화", "내부 공변량 이동"],
+      "importance": "medium"
+    },
+
+    "CNN": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["신경망", "역전파"],
+      "next_concepts": ["이미지분류", "객체검출", "GAN"],
+      "related_concepts": ["풀링", "패딩", "스트라이드"],
+      "quiz_topics": ["합성곱", "필터", "풀링", "특징맵", "LeNet", "VGG", "ResNet"],
+      "importance": "high"
+    },
+
+    "RNN": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["신경망", "역전파"],
+      "next_concepts": ["LSTM", "GRU", "Transformer"],
+      "related_concepts": ["시퀀스 데이터", "자연어처리"],
+      "quiz_topics": ["순환신경망", "시퀀스 처리", "기울기 소실", "BPTT"],
+      "importance": "high"
+    },
+
+    "LSTM": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["RNN"],
+      "next_concepts": ["Transformer", "자연어처리"],
+      "related_concepts": ["GRU", "Attention"],
+      "quiz_topics": ["게이트 구조", "셀 상태", "망각게이트", "입력게이트"],
+      "importance": "medium"
+    },
+
+    "Transformer": {
+      "subject": "딥러닝",
+      "difficulty": 4,
+      "prerequisites": ["LSTM", "Attention"],
+      "next_concepts": ["BERT", "GPT", "LLM"],
+      "related_concepts": ["자연어처리", "Self-Attention"],
+      "quiz_topics": ["Self-Attention", "Multi-Head Attention", "Positional Encoding", "인코더-디코더"],
+      "importance": "high"
+    },
+
+    "Attention": {
+      "subject": "딥러닝",
+      "difficulty": 3,
+      "prerequisites": ["RNN", "LSTM"],
+      "next_concepts": ["Transformer", "Self-Attention"],
+      "related_concepts": ["Query", "Key", "Value"],
+      "quiz_topics": ["Attention 메커니즘", "Attention Score", "Softmax"],
+      "importance": "high"
+    },
+
+    "VAE": {
+      "subject": "생성모델",
+      "difficulty": 4,
+      "prerequisites": ["신경망", "확률통계", "손실함수"],
+      "next_concepts": ["GAN", "Diffusion Model"],
+      "related_concepts": ["잠재공간", "인코더", "디코더"],
+      "quiz_topics": ["잠재변수", "ELBO", "재파라미터화", "KL Divergence"],
+      "importance": "medium"
+    },
+
+    "GAN": {
+      "subject": "생성모델",
+      "difficulty": 4,
+      "prerequisites": ["신경망", "CNN", "손실함수"],
+      "next_concepts": ["Diffusion Model", "이미지 생성"],
+      "related_concepts": ["VAE", "생성자", "판별자"],
+      "quiz_topics": ["Generator", "Discriminator", "Nash Equilibrium", "Mode Collapse", "훈련 불안정성"],
+      "importance": "high"
+    },
+
+    "Diffusion Model": {
+      "subject": "생성모델",
+      "difficulty": 4,
+      "prerequisites": ["신경망", "확률통계", "VAE"],
+      "next_concepts": ["이미지 생성", "Stable Diffusion"],
+      "related_concepts": ["GAN", "노이즈 제거"],
+      "quiz_topics": ["Forward Process", "Reverse Process", "노이즈 스케줄", "DDPM"],
+      "importance": "medium"
+    },
+
+    "지도학습": {
+      "subject": "머신러닝",
+      "difficulty": 2,
+      "prerequisites": ["확률통계", "선형대수"],
+      "next_concepts": ["분류", "회귀", "신경망"],
+      "related_concepts": ["비지도학습", "강화학습"],
+      "quiz_topics": ["레이블 데이터", "분류vs회귀", "과적합", "일반화"],
+      "importance": "high"
+    },
+
+    "비지도학습": {
+      "subject": "머신러닝",
+      "difficulty": 2,
+      "prerequisites": ["확률통계", "선형대수"],
+      "next_concepts": ["클러스터링", "주성분분석", "VAE"],
+      "related_concepts": ["지도학습", "생성모델"],
+      "quiz_topics": ["K-Means", "PCA", "클러스터링", "차원축소"],
+      "importance": "medium"
+    },
+
+    "강화학습": {
+      "subject": "강화학습",
+      "difficulty": 3,
+      "prerequisites": ["확률통계", "신경망"],
+      "next_concepts": ["Q-learning", "Policy Gradient", "DQN"],
+      "related_concepts": ["MDP", "보상함수"],
+      "quiz_topics": ["Agent", "Environment", "State", "Action", "Reward", "Policy", "Value Function"],
+      "importance": "high"
+    },
+
+    "Q-learning": {
+      "subject": "강화학습",
+      "difficulty": 3,
+      "prerequisites": ["강화학습"],
+      "next_concepts": ["DQN", "SARSA"],
+      "related_concepts": ["MDP", "벨만방정식"],
+      "quiz_topics": ["Q테이블", "Q값 업데이트", "Exploration vs Exploitation", "Epsilon-Greedy"],
+      "importance": "high"
+    },
+
+    "DQN": {
+      "subject": "강화학습",
+      "difficulty": 4,
+      "prerequisites": ["Q-learning", "CNN", "신경망"],
+      "next_concepts": ["Policy Gradient", "Actor-Critic"],
+      "related_concepts": ["Experience Replay", "Target Network"],
+      "quiz_topics": ["딥Q네트워크", "Experience Replay", "Target Network", "수렴 안정성"],
+      "importance": "medium"
+    },
+
+    "RAG": {
+      "subject": "인공지능 시스템",
+      "difficulty": 3,
+      "prerequisites": ["임베딩", "벡터DB"],
+      "next_concepts": ["LangChain", "AI Agent"],
+      "related_concepts": ["LLM", "검색엔진"],
+      "quiz_topics": ["Document Loader", "Text Splitter", "Embedding", "Vector Store", "Retriever", "Augmentation", "Generation"],
+      "importance": "high"
+    },
+
+    "임베딩": {
+      "subject": "인공지능 시스템",
+      "difficulty": 2,
+      "prerequisites": ["신경망", "자연어처리"],
+      "next_concepts": ["RAG", "벡터DB", "유사도 검색"],
+      "related_concepts": ["Word2Vec", "BERT"],
+      "quiz_topics": ["임베딩 벡터", "코사인 유사도", "차원", "문장 임베딩"],
+      "importance": "high"
+    },
+
+    "벡터DB": {
+      "subject": "인공지능 시스템",
+      "difficulty": 2,
+      "prerequisites": ["임베딩"],
+      "next_concepts": ["RAG"],
+      "related_concepts": ["ChromaDB", "Pinecone", "유사도 검색"],
+      "quiz_topics": ["벡터 인덱싱", "ANN 검색", "ChromaDB", "메타데이터 필터"],
+      "importance": "medium"
+    },
+
+    "LLM": {
+      "subject": "인공지능 시스템",
+      "difficulty": 3,
+      "prerequisites": ["Transformer", "자연어처리"],
+      "next_concepts": ["RAG", "파인튜닝", "AI Agent", "프롬프트 엔지니어링"],
+      "related_concepts": ["GPT", "BERT", "LLaMA"],
+      "quiz_topics": ["사전학습", "프롬프트", "토큰", "컨텍스트 윈도우", "Hallucination"],
+      "importance": "high"
+    },
+
+    "파인튜닝": {
+      "subject": "인공지능 시스템",
+      "difficulty": 4,
+      "prerequisites": ["LLM", "Optimizer"],
+      "next_concepts": ["LoRA", "RLHF"],
+      "related_concepts": ["SFT", "LoRA", "QLoRA"],
+      "quiz_topics": ["SFTTrainer", "LoRA", "QLoRA", "PEFT", "하이퍼파라미터"],
+      "importance": "medium"
+    },
+
+    "LangChain": {
+      "subject": "인공지능 시스템",
+      "difficulty": 3,
+      "prerequisites": ["RAG", "LLM"],
+      "next_concepts": ["AI Agent", "LangGraph"],
+      "related_concepts": ["Tool", "Chain", "Memory"],
+      "quiz_topics": ["Document Loader", "Chain", "Tool", "Memory", "Callback"],
+      "importance": "high"
+    },
+
+    "AI Agent": {
+      "subject": "인공지능 시스템",
+      "difficulty": 4,
+      "prerequisites": ["LLM", "LangChain", "RAG"],
+      "next_concepts": ["Multi-Agent", "AutoGPT"],
+      "related_concepts": ["ReAct", "Tool Use", "Planning"],
+      "quiz_topics": ["ReAct", "Tool Calling", "Planning", "Orchestrator", "State Machine"],
+      "importance": "high"
+    },
+
+    "프롬프트 엔지니어링": {
+      "subject": "인공지능 시스템",
+      "difficulty": 2,
+      "prerequisites": ["LLM"],
+      "next_concepts": ["RAG", "AI Agent"],
+      "related_concepts": ["Few-shot", "Chain-of-Thought"],
+      "quiz_topics": ["Zero-shot", "Few-shot", "CoT", "시스템 프롬프트", "Role Playing"],
+      "importance": "medium"
+    }
+  }
+}
